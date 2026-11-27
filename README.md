@@ -1,14 +1,14 @@
 # Furin Shop
 
-- An e-commerce platform for online clothing retail and store management.
+- An e-commerce platform for online clothing retail and store management
 
 ## Tech Stack
 
-- Laravel, PHP, Ajax, Bootstrap, MySQL.
+- PHP, Laravel, HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap, MySQL
 
 ## Features
 
-### 1. Customer Features
+### Customer Features
 
 - User authentication
 - Update personal information and change password
@@ -26,7 +26,7 @@
 - Confirm, cancel, or return orders
 - View order history
 
-### 2. Admin Features
+### Admin Features
 
 - Manage products (create, view, update, delete)
 - Manage product details, including sizes, colors, images, and stock
@@ -42,7 +42,7 @@
 
 ## Screenshots
 
-Here are some screenshots showcasing the application.
+Here are some screenshots showcasing the application
 
 <img src="public/readme/marketing.jpeg" />
 <img src="public/readme/shop.jpeg" />
@@ -74,10 +74,10 @@ Here are some screenshots showcasing the application.
 
 ```bash
 # Clone the repository
-git clone https://github.com/enyan27/T7BE2-furin-shop.git
+git clone https://github.com/enyan27/G7BE2-furin-shop.git
 
 # Navigate to the project directory
-cd T7BE2-furin-shop
+cd G7BE2-furin-shop
 
 # Install PHP dependencies
 composer install
