@@ -1,10 +1,10 @@
-# Furin Shop
+# Fashion Store
 
-- An e-commerce platform for online clothing retail and store management
+- An end-to-end e-commerce platform that integrates the complete shopping experience, online payments via VNPAY and PayPal, automated email invoice delivery, and a comprehensive admin management system
 
 ## Tech Stack
 
-- PHP, Laravel, HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap, MySQL
+- Laravel, PHP, HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap, MySQL
 
 ## Features
 
@@ -74,10 +74,10 @@ Here are some screenshots showcasing the application
 
 ```bash
 # Clone the repository
-git clone https://github.com/enyan27/G7BE2-furin-shop.git
+git clone https://github.com/enyan27/G7BE2-fashion-store.git
 
 # Navigate to the project directory
-cd G7BE2-furin-shop
+cd G7BE2-fashion-store
 
 # Install PHP dependencies
 composer install
